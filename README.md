@@ -56,7 +56,7 @@ This repository contains the end-to-end engineering solutions, Python scripts, a
 ### 2. Secure LLM Chatbot Architecture
 A production-grade enterprise chatbot requires security guardrails wrapped around the retrieval and inference pipeline:
 
-![LLM Chatbot Architecture](architecture_diagram.png)
+![LLM Chatbot Architecture](LLM%20Chatbot%20Architecture.png)
 
 1. **API Gateway & Input Guardrails:** Enforces authentication, rate limiting, PII redaction, and prompt injection detection before queries hit the orchestration plane.
 2. **Orchestration & Memory Layer:** Manages sliding-window conversation state, query rewriting, and deterministic routing between RAG retrieval and external tool calls.
